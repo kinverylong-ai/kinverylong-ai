@@ -1,57 +1,43 @@
-# Hi, I'm Gurdharam Jeet Singh 👋
+# Gurdharam Jeet Singh (`kinverylong-ai`)
 
-**Founder & Full-Stack / AI Systems Engineer — [Gurdharam Enterprise](https://www.gurdharam.com/) (`UDYAM-PB-03-0079744` · Meta Verified Business)**  
-Engineering **2D/3D WebGL Sites**, **Direct Meta WhatsApp Cloud API Bots**, **AI Video Pipelines**, **Technical SEO/GEO**, and **Frappe / EduCore ERPs** from Bathinda & Sri Muktsar Sahib, Punjab.
+Founder and Full-Stack / AI Systems Engineer at [Gurdharam Enterprise](https://www.gurdharam.com/) (`UDYAM-PB-03-0079744` · Meta Verified Business), building 2D/3D React and WebGL websites, direct Meta WhatsApp Cloud API automation, browser voice tooling, and Frappe 15 / ERPNext systems out of Bathinda and Sri Muktsar Sahib, Punjab.
 
-[![Master Resume](https://img.shields.io/badge/📄_Resume-PDF_Download-0284c7?style=for-the-badge)](https://www.gurdharam.com/resume.pdf)
-[![Live Portfolio](https://img.shields.io/badge/🌐_Portfolio-gurdharam.com-10b981?style=for-the-badge)](https://www.gurdharam.com/)
-[![Services & Pricing](https://img.shields.io/badge/⚙️_Services-Catalog-d4a853?style=for-the-badge)](https://www.gurdharam.com/products)
-[![Engineering Blog](https://img.shields.io/badge/📝_Engineering-Blog-6366f1?style=for-the-badge)](https://www.gurdharam.com/blog)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0a66c2?style=for-the-badge)](https://in.linkedin.com/in/gurdharam-jeet-singh-691a17275)
-[![Email](https://img.shields.io/badge/📧_Email-gurination1@gmail.com-ea4335?style=for-the-badge)](mailto:gurination1@gmail.com)
+- **Website & Services:** [gurdharam.com](https://www.gurdharam.com/) · [Service Catalog](https://www.gurdharam.com/products) · [Engineering Blog](https://www.gurdharam.com/blog)
+- **Open-Source Index:** [kinverylong-ai.github.io](https://kinverylong-ai.github.io/)
+- **Kaggle:** [kaggle.com/gurination](https://www.kaggle.com/gurination)
+- **LinkedIn:** [Gurdharam Jeet Singh](https://in.linkedin.com/in/gurdharam-jeet-singh-691a17275)
 
----
+## Open-Source Packages & Tools (MIT)
 
-### 🌐 Production Websites & 3D WebGL Case Studies
-
-| Website | Stack | Live URL & Canonical Engineering Audit |
+| Repository | Purpose | Verification / Notes |
 |---|---|---|
-| **BioPrac** | React, Three.js WebGL Fog, GSAP, Lenis | [Live Site](https://bioprac.vercel.app) · [Audit](https://www.gurdharam.com/blog/bioprac-precision-health-webgl) |
-| **Branders** | Next.js, Lenis, GSAP Automotive Showcase | [Live Site](https://branders-auto.vercel.app) · [Audit](https://www.gurdharam.com/blog/branders-bespoke-automotive-showcase) |
-| **SOLUM Minerals** | Procedural Three.js Digital Twin, Splide | [Live Site](https://solum-minerals.vercel.app) · [Audit](https://www.gurdharam.com/blog/solum-minerals-3d-bio-fertilizer) |
-| **Dream Heights** | Barba.js, GSAP, Lenis, ApartmentComplex JSON-LD | [Live Site](https://dreamheights-source.vercel.app/) · [Audit](https://www.gurdharam.com/blog/dream-heights-luxury-residences-bathinda) |
+| **[waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac)** | Zero-dependency ESM/CJS Meta WhatsApp Cloud API `X-Hub-Signature-256` constant-time raw-body verifier (`verifySignature`, Express, Fastify) | `12/12` `node --test` · [WhatsApp Cloud API Bots](https://www.gurdharam.com/products/fizens) |
+| **[pcm-recorder-worklet](https://github.com/kinverylong-ai/pcm-recorder-worklet)** | Browser `AudioWorkletProcessor` downsampling 48 kHz/44.1 kHz Float32 mic audio to 16 kHz Int16 PCM with zero-copy transfer & RMS barge-in gate | `8/8` `node --test` · [AudioWorklet + Silero VAD](https://www.gurdharam.com/blog/webrtc-audioworklet-silero-vad) |
+| **[indian-statute-mcp](https://github.com/kinverylong-ai/indian-statute-mcp)** | Lightweight Node.js STDIO JSON-RPC 2.0 MCP server over 32 original compliance reference entries (`DPDP-2023`, `IT-2000`, `MSMED-2006`) + `glama.json` | `2/2` `node --test` · [DPDP Air-Gapped Legal LLM](https://www.gurdharam.com/blog/dpdp-air-gapped-legal-llm) |
+| **[school_erp](https://github.com/kinverylong-ai/school_erp)** | Multi-school CBSE and PSEB isolation on Frappe 15 / ERPNext 15 with `permission_query_conditions` hooks, PEN/APAAR/UDISE+ fields, and multi-company fees | [CBSE/PSEB School ERP Case Study](https://www.gurdharam.com/blog/cbse-pseb-multi-school-frappe-erp) |
+
+## Production Builds & Engineering Audits
+
+| Project | Stack | Live URL & Technical Write-Up |
+|---|---|---|
+| **BioPrac** | React, Three.js WebGL Fog, GSAP, Lenis | [Live Site](https://bioprac.vercel.app) · [Case Study](https://www.gurdharam.com/blog/bioprac-precision-health-webgl) |
+| **Branders** | Next.js, Lenis, GSAP | [Live Site](https://branders-auto.vercel.app) · [Case Study](https://www.gurdharam.com/blog/branders-bespoke-automotive-showcase) |
+| **SOLUM Minerals** | Procedural Three.js, Splide | [Live Site](https://solum-minerals.vercel.app) · [Case Study](https://www.gurdharam.com/blog/solum-minerals-3d-bio-fertilizer) |
+| **Dream Heights** | Barba.js, GSAP, Lenis, JSON-LD | [Live Site](https://dreamheights.in/) · [Case Study](https://www.gurdharam.com/blog/dream-heights-luxury-residences-bathinda) |
 | **Kirat Interior** | Express 5, MongoDB, LocalBusiness JSON-LD | [Live Site](https://www.kiratinterior.com/) · [Case Study](https://www.gurdharam.com/blog/kirat-interior-local-seo-express) |
-| **NEOVRIT** | Three.js r128, GLTFLoader, GSAP ScrollTrigger | [Live Site](https://neovrit.vercel.app) · [Audit](https://www.gurdharam.com/blog/neovrit-webgl-digital-twin) |
+| **NEOVRIT** | Three.js, GLTFLoader, GSAP ScrollTrigger | [Live Site](https://neovrit.vercel.app) · [Case Study](https://www.gurdharam.com/blog/neovrit-webgl-digital-twin) |
+| **CP System WABA Bot** | Express 4.19, Meta Cloud API, HMAC-SHA256, Redis, Caddy | [Live Client](https://www.cpsystem.in/) · [Sales Bot Notes](https://www.gurdharam.com/blog/cp-system-b2b-whatsapp-sales-bot) |
+| **DoodHisaab** | Flutter, Riverpod, SQLite WAL Mode | [Offline Architecture](https://www.gurdharam.com/blog/doodhisaab-offline-dairy-ledger) |
+| **FasalDoctor** | Flutter, TensorFlow Lite INT8 | [Offline Crop App](https://www.gurdharam.com/blog/fasal-doctor-offline-crop-disease-app) |
 
-Explore all services & transparent INR pricing at **[gurdharam.com/products](https://www.gurdharam.com/products)**.
+## Core Service Areas
 
----
+- [2D and 3D React / WebGL Websites](https://www.gurdharam.com/products/orionix)
+- [Direct Meta WhatsApp Cloud API Automation](https://www.gurdharam.com/products/fizens)
+- [Custom Offline AI & Field Applications](https://www.gurdharam.com/products/kokoro)
+- [Multi-School Frappe 15 ERP Systems](https://www.gurdharam.com/products/candreva)
 
-### 🚀 Systems, Apps & AI Engineering
+## Background
 
-| Project | Stack | Canonical Breakdown |
-|---|---|---|
-| **CBSE/PSEB School ERP** | Frappe 15.91.3, ERPNext 15, Education 15, 17 Query Hooks | [453/453 Playwright UAT Case Study](https://www.gurdharam.com/blog/cbse-pseb-multi-school-frappe-erp) |
-| **EduCore College ERP** | React 19, TypeScript, Express 4.21, 3-Tier DB Failover | [206 Endpoints Breakdown](https://www.gurdharam.com/blog/educore-college-erp) |
-| **yt-auto Fleet** | Python, FFmpeg, GitHub Actions, Multimodal Judge AI | [13-Phase Pipeline](https://www.gurdharam.com/blog/github-actions-1080p60-video-pipeline) · [5-Channel Fleet](https://www.gurdharam.com/blog/youtube-automation-fleet-5-channels) |
-| **CP System WABA AI** | Express, Meta Cloud API v21, HMAC-SHA256, Redis, Caddy | [Live Client](https://www.cpsystem.in) · [Webhook Security](https://www.gurdharam.com/blog/whatsapp-cloud-api-hmac-webhook) |
-| **Three.js Mobile DPR** | WebGL, DPR Clamping (1.5/2.0), IntersectionObserver | [Engineering Guide](https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization) |
-| **DoodHisaab** | Flutter, Dart, Riverpod, SQLite WAL Mode | [Offline Architecture](https://www.gurdharam.com/blog/doodhisaab-offline-dairy-ledger) |
-| **FasalDoctor** | Flutter, TensorFlow Lite INT8, Background Isolate | [Architecture & IDF Notes](https://www.gurdharam.com/blog/fasal-doctor-offline-crop-disease-app) |
-| **TakeMyInterview.ai** | 16 kHz PCM, Whisper C++, vLLM, Piper TTS | [Architecture Notes](https://www.gurdharam.com/blog/takemyinterview-ai-mock-interviews) |
-
----
-
-### 🛠️ Technical Arsenal
-
-* **Languages**: TypeScript, JavaScript (ES6+), Python, SQL (PostgreSQL / MariaDB / SQLite WAL), HTML5, CSS3, Bash, Dart
-* **Frontend**: React, Next.js, Tailwind CSS, Vite, Three.js, WebGL, GLSL, GSAP, Lenis
-* **Backend & ERPs**: Node.js, Express, Frappe 15 / ERPNext, PostgreSQL, Redis, BullMQ, Docker, Caddy
-* **Cloud & AI**: Meta WhatsApp Cloud API, Sarvam AI, Exotel PSTN, Groq / Mistral / Gemini APIs, GitHub Actions
-
----
-
-### 📍 About Me
-* 🎓 **Education**: B.Sc. (Hons.) Computer Science at Baba Farid Group of Institutions (BFGI, Deon, Bathinda) &bull; **CGPA: 8.4 / 10.0**
-* 📍 **Base**: Bathinda (151001) & Sri Muktsar Sahib, Punjab, India
-* 📬 **Contact**: gurination1@gmail.com | +91 90411 72159
+- **Education:** B.Sc. (Hons.) Agriculture (2025-2029 Expected), BFGI Deon, Bathinda, Punjab
+- **Contact:** `gurination1@gmail.com` · `+91 86996 91011`
