@@ -3,7 +3,7 @@
 Founder and Full-Stack / AI Systems Engineer at [Gurdharam Enterprise](https://www.gurdharam.com/) (`UDYAM-PB-03-0079744` · Meta Verified Business), building 2D/3D React and WebGL websites, direct Meta WhatsApp Cloud API automation, browser voice tooling, and Frappe 15 / ERPNext systems out of Bathinda and Sri Muktsar Sahib, Punjab.
 
 - **Website & Services:** [gurdharam.com](https://www.gurdharam.com/) · [Service Catalog](https://www.gurdharam.com/products) · [Engineering Blog](https://www.gurdharam.com/blog)
-- **Open-Source Index:** [kinverylong-ai.github.io](https://kinverylong-ai.github.io/)
+- **Open-Source Index:** [kinverylong-ai.github.io](https://kinverylong-ai.github.io/) · [Malwa Punjab Hub](https://kinverylong-ai.github.io/malwa-punjab-engineering/) · [Punjab & Tricity](https://kinverylong-ai.github.io/punjab-regions/) · [9 Services Matrix](https://kinverylong-ai.github.io/services/)
 - **Kaggle:** [kaggle.com/gurination](https://www.kaggle.com/gurination)
 - **LinkedIn:** [Gurdharam Jeet Singh](https://in.linkedin.com/in/gurdharam-jeet-singh-691a17275)
 
@@ -30,12 +30,17 @@ Founder and Full-Stack / AI Systems Engineer at [Gurdharam Enterprise](https://w
 | **DoodHisaab** | Flutter, Riverpod, SQLite WAL Mode | [Offline Architecture](https://www.gurdharam.com/blog/doodhisaab-offline-dairy-ledger) |
 | **FasalDoctor** | Flutter, TensorFlow Lite INT8 | [Offline Crop App](https://www.gurdharam.com/blog/fasal-doctor-offline-crop-disease-app) |
 
-## Core Service Areas
+## Core Service Areas (All 9 Offerings)
 
-- [2D and 3D React / WebGL Websites](https://www.gurdharam.com/products/orionix)
-- [Direct Meta WhatsApp Cloud API Automation](https://www.gurdharam.com/products/fizens)
-- [Custom Offline AI & Field Applications](https://www.gurdharam.com/products/kokoro)
-- [Multi-School Frappe 15 ERP Systems](https://www.gurdharam.com/products/candreva)
+- [2D and 3D React / WebGL Websites (Orionix · ₹5,000–20,000)](https://www.gurdharam.com/products/orionix)
+- [Direct Meta WhatsApp Cloud API Automation (Fizens · ₹2,000)](https://www.gurdharam.com/products/fizens)
+- [Custom Offline AI & Field Apps (Kokoro · ₹5,000–20,000)](https://www.gurdharam.com/products/kokoro)
+- [Multi-School & College Frappe 15 ERP (Candreva · ₹5/student)](https://www.gurdharam.com/products/candreva)
+- [Frappe ERP & Enterprise Billing (James Nolan · ₹7,500+)](https://www.gurdharam.com/products/james-nolan)
+- [Offline GST Billing & POS Software (Brandon Paul · ₹5,000)](https://www.gurdharam.com/products/brandon-paul)
+- [AI Video Content Engine (Intelly · ₹5,000/mo)](https://www.gurdharam.com/products/intelly)
+- [Technical SEO & GEO Search Growth (Aurea · ₹2,500+)](https://www.gurdharam.com/products/aurea)
+- [Production Security & Code Audits (Griddie · ₹5,000)](https://www.gurdharam.com/products/griddie)
 
 ## Background
 
